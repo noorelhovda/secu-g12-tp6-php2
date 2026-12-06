@@ -1,0 +1,128 @@
+/* TP 6 - PHP (part 2) : feuille de style commune à toutes les pages.
+   Elle reprend le style du TP4 (mêmes ids et mêmes classes). */
+
+/* ---------- Conteneur principal (id donné dans le TP4) ---------- */
+#table_container {
+    width: 900px;
+    max-width: 95%;
+    margin: 30px auto;
+    font-family: Calibri, Arial, sans-serif;
+    font-size: 14px;
+    color: #333;
+    background: #fff;
+    border: 2px solid #ddd;
+}
+
+/* ---------- Tableau ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #007bb8;
+    color: #fff;
+    padding: 10px 8px;
+    text-align: center;
+    font-size: 14px;
+    border: 1px solid #e5e5e5;
+}
+
+td {
+    padding: 10px 8px;
+    border: 1px solid #e5e5e5;
+}
+
+/* Colonnes (classes imposées par l'énoncé) */
+.col_number {
+    width: 60px;
+    text-align: center;
+}
+
+.col_text {
+    text-align: left;
+    padding-left: 12px;
+}
+
+.col_chkbox {
+    width: 80px;
+    text-align: center;
+}
+
+/* ---------- Espace résumé : p1 à gauche, p3 à droite ---------- */
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #efefef;
+    padding-left: 12px;
+    padding-right: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* ---------- Boutons ---------- */
+button {
+    border: none;
+    color: #fff;
+    font-family: inherit;
+    font-weight: bold;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+.btn-add   { background-color: green; }
+.btn-del   { background-color: red; }
+.btn-consol { background-color: orange; }
+
+#container_btn {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    padding: 14px 12px;
+}
+
+/* Chaque bouton est dans un petit formulaire (navigation) : on retire sa marge */
+#container_btn form {
+    margin: 0;
+}
+
+/* ---------- Pages de formulaires et de JSON ---------- */
+.conteneur-form {
+    width: 460px;
+    max-width: 95%;
+    margin: 30px auto;
+    font-family: Calibri, Arial, sans-serif;
+    font-size: 16px;
+    color: #333;
+}
+
+.conteneur-form input[type="text"],
+.conteneur-form input[type="number"] {
+    width: 260px;
+    padding: 5px;
+    margin-left: 6px;
+    border: 1px solid #555;
+}
+
+/* Boutons bleus des pages de formulaires (Ajouter, Supprimer, Annuler, Retour) */
+.btn-bleu {
+    background-color: #007bb8;
+    font-size: 15px;
+    padding: 9px 18px;
+    margin-right: 6px;
+}
+
+/* Message d'erreur affiché au-dessus du formulaire */
+.erreur {
+    background: #ffd6d6;
+    border: 1px solid #e00000;
+    color: #900;
+    padding: 8px 10px;
+}
+
+/* Texte JSON affiché par dataJson.php */
+.json {
+    font-size: 15px;
+    line-height: 1.4;
+    word-wrap: break-word;
+}
